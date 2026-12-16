@@ -2,7 +2,7 @@
 
 \# TP 1 — Croissance bactérienne et température
 
-\*\*Auteurs :\*\* Amina Benali, Yacine Kaci — Master Microbiologie Appliquée, USTO-MB
+\*\*Auteurs :\*\* Alaa Bouguelta — Master Biochimie Appliquée, USTO-MB
 
 \## Objectif
 
